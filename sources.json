@@ -12,11 +12,11 @@
       "id_map": {}
     },
     {
-      "name": "IPTVX.ONE / Lorax121",
+      "name": "EPGX.NET",
       "enabled": true,
-      "url": "https://raw.githubusercontent.com/Lorax121/epg_v2/main/data/EPG_LITE.xml.gz",
+      "url": "https://epgx.net/epg.xml.gz",
       "fallback_urls": [],
-      "match_same_ids": false,
+      "match_same_ids": true,
       "required_matches": false,
       "id_map": {}
     }
