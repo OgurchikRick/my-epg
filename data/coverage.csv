@@ -52,7 +52,7 @@
 11925,covered,EPG.ONE / Lorax121,70
 11974,missing,,0
 11997,missing,,0
-2003,covered,EPG.ONE / Lorax121,117
+2003,covered,EPG.ONE / Lorax121,116
 2005,covered,EPG.ONE / Lorax121,75
 2042,covered,EPG.ONE / Lorax121,22
 2043,covered,EPG.ONE / Lorax121,124
@@ -298,7 +298,7 @@
 6860,covered,EPG.ONE / Lorax121,62
 6861,covered,EPG.ONE / Lorax121,9
 7007,covered,EPG.ONE / Lorax121,3
-723,covered,EPG.ONE / Lorax121,232
+723,covered,EPG.ONE / Lorax121,231
 7233,covered,EPG.ONE / Lorax121,12
 7235,covered,EPG.ONE / Lorax121,68
 7236,covered,EPG.ONE / Lorax121,11
@@ -368,7 +368,7 @@
 8867,covered,EPG.ONE / Lorax121,17
 8872,covered,EPG.ONE / Lorax121,17
 8874,covered,EPG.ONE / Lorax121,23
-8878,covered,EPG.ONE / Lorax121,43
+8878,covered,EPG.ONE / Lorax121,42
 8880,covered,EPG.ONE / Lorax121,8
 8881,covered,EPG.ONE / Lorax121,9
 8883,covered,EPG.ONE / Lorax121,11
@@ -447,9 +447,25 @@
 9389,missing,,0
 9648,covered,EPG.ONE / Lorax121,15
 9764,covered,EPG.ONE / Lorax121,103
+bein-sports-xtra-us,covered,EPGX.NET,44
 box-beonedge,covered,EPGX.NET,21
 box-beonedge1live,missing,,0
 box-beonedge2live,missing,,0
+box-sport-1-live,covered,EPGX.NET,11
+box-sport-10-live,covered,EPGX.NET,9
+box-sport-11-live,covered,EPGX.NET,9
+box-sport-12-live,covered,EPGX.NET,12
+box-sport-13-live,covered,EPGX.NET,4
+box-sport-14-live,covered,EPGX.NET,10
+box-sport-15-live,covered,EPGX.NET,8
+box-sport-2-live,covered,EPGX.NET,13
+box-sport-3-live,covered,EPGX.NET,11
+box-sport-4-live,covered,EPGX.NET,10
+box-sport-5-live,covered,EPGX.NET,12
+box-sport-6-live,covered,EPGX.NET,18
+box-sport-7-live,covered,EPGX.NET,10
+box-sport-8-live,covered,EPGX.NET,10
+box-sport-9-live,covered,EPGX.NET,16
 box-sportcast,covered,EPGX.NET,16
 box-sportcast-live1,covered,EPGX.NET,12
 box-sportcast-live2,covered,EPGX.NET,5
@@ -458,6 +474,8 @@ box-sportcast-live4,covered,EPGX.NET,3
 box-sportcast-live5,covered,EPGX.NET,3
 box-sportcast-live6,covered,EPGX.NET,3
 box-sportcast-live7,covered,EPGX.NET,3
+box-sportcast-live8,covered,EPGX.NET,3
+box-sportcast-live9,covered,EPGX.NET,3
 canal-pl-sport-3-cz,covered,EPGX.NET,2
 canal-pl-sport-cz,covered,EPGX.NET,34
 canal-pl-sport2-cz,covered,EPGX.NET,22
@@ -469,16 +487,22 @@ extreme-pl,covered,EPGX.NET,35
 fifa-plus-uk,covered,EPGX.NET,22
 maincast-sport,covered,EPGX.NET,30
 nova-sport6-cz,covered,EPGX.NET,20
+okko-chemp,covered,EPGX.NET,11
 play-sport-1-be,covered,EPGX.NET,22
 play-sport-2-be,covered,EPGX.NET,2
 s-sport-2-tr,covered,EPGX.NET,10
 setanta2-lt,covered,EPGX.NET,22
+sila,covered,EPGX.NET,26
 spor-smart-2-tr,covered,EPGX.NET,27
 sport-plus-kz,covered,EPGX.NET,29
 sport3-ua,covered,EPGX.NET,4
-sport4-ua,covered,EPGX.NET,65
+sport4-ua,covered,EPGX.NET,64
 sport5,covered,EPGX.NET,28
 sportklub-pl,covered,EPGX.NET,23
+start,covered,EPGX.NET,27
+start-basket,covered,EPGX.NET,25
+start-triumf,covered,EPGX.NET,27
+tochka-otryva,covered,EPGX.NET,75
 tvn-turbo-pl,covered,EPGX.NET,57
 velilla-euro1984,covered,EPGX.NET,21
 velilla-euro1988,covered,EPGX.NET,24
