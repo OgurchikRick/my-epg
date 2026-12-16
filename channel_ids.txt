@@ -28,7 +28,6 @@
 11428
 11435
 11436
-11456
 11808
 11812
 11813
@@ -252,6 +251,7 @@
 5088
 5700
 5950
+5sport-plus-il
 6314
 6489
 6490
@@ -304,7 +304,6 @@
 7239
 7244
 7255
-7507
 7517
 7531
 7532
@@ -436,7 +435,6 @@
 9296
 9324
 9325
-93254
 9384
 9385
 9386
@@ -499,6 +497,7 @@ eleven-sports-1
 eleven-sports-2
 eleven-sports-3
 eleven-sports-4
+espn1-nl
 eurosport-3-pl
 eurosport-4-pl
 eurosport-4k
@@ -512,16 +511,21 @@ play-sport-2-be
 s-sport-2-tr
 setanta2-lt
 sila
+sky-sports-maine
 spor-smart-2-tr
 sport-plus-kz
+sport1-de
 sport3-ua
 sport4-ua
 sport5
+sportdigital-1plus
+sportdigital-fussball
 sportklub-pl
 start
 start-basket
 start-triumf
 tochka-otryva
+trace-sport-stars
 tvn-turbo-pl
 velilla-euro1984
 velilla-euro1988
@@ -552,4 +556,11 @@ velilla-wc2014
 velilla-wc2018
 velilla-wc2022
 velilla-wc2026
+yes-sport-1
+yes-sport-2
+yes-sport-3
+yes-sport-4
+yes-sport-5
+ziggo-sport1-nl
+ziggo-sport2-nl
 ziggo-sport6-nl
