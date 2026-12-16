@@ -39,17 +39,17 @@
 11839,missing,,0
 11844,missing,,0
 11845,missing,,0
-11846,covered,EPG.ONE / Lorax121,13
-11847,covered,EPG.ONE / Lorax121,14
+11846,covered,EPG.ONE / Lorax121,12
+11847,covered,EPG.ONE / Lorax121,13
 11848,missing,,0
 11849,missing,,0
 11850,missing,,0
 11919,covered,EPG.ONE / Lorax121,20
 11920,covered,EPG.ONE / Lorax121,16
 11921,covered,EPG.ONE / Lorax121,9
-11922,covered,EPG.ONE / Lorax121,9
+11922,covered,EPG.ONE / Lorax121,8
 11923,covered,EPG.ONE / Lorax121,9
-11925,covered,EPG.ONE / Lorax121,70
+11925,covered,EPG.ONE / Lorax121,69
 11974,missing,,0
 11997,missing,,0
 2003,covered,EPG.ONE / Lorax121,93
@@ -61,7 +61,7 @@
 2050,covered,EPG.ONE / Lorax121,95
 2051,covered,EPG.ONE / Lorax121,92
 2052,covered,EPG.ONE / Lorax121,47
-2053,covered,EPG.ONE / Lorax121,112
+2053,covered,EPG.ONE / Lorax121,111
 2054,covered,EPG.ONE / Lorax121,83
 2055,covered,EPG.ONE / Lorax121,9
 2079,missing,,0
@@ -76,11 +76,11 @@
 2104,covered,EPG.ONE / Lorax121,15
 2105,covered,EPG.ONE / Lorax121,9
 2106,covered,EPG.ONE / Lorax121,17
-2107,covered,EPG.ONE / Lorax121,104
+2107,covered,EPG.ONE / Lorax121,103
 2118,covered,EPG.ONE / Lorax121,19
 2123,covered,EPG.ONE / Lorax121,3
-2138,covered,EPG.ONE / Lorax121,21
-2144,covered,EPG.ONE / Lorax121,23
+2138,covered,EPG.ONE / Lorax121,20
+2144,covered,EPG.ONE / Lorax121,22
 2145,covered,EPG.ONE / Lorax121,111
 2147,covered,EPG.ONE / Lorax121,212
 2148,covered,EPG.ONE / Lorax121,32
@@ -88,29 +88,29 @@
 2181,covered,EPG.ONE / Lorax121,11
 2195,missing,,0
 2197,covered,EPG.ONE / Lorax121,9
-2198,covered,EPG.ONE / Lorax121,39
-2201,covered,EPG.ONE / Lorax121,22
-2204,covered,EPG.ONE / Lorax121,29
+2198,covered,EPG.ONE / Lorax121,38
+2201,covered,EPG.ONE / Lorax121,21
+2204,covered,EPG.ONE / Lorax121,28
 2205,missing,,0
 2210,covered,EPG.ONE / Lorax121,46
 2212,covered,EPG.ONE / Lorax121,18
 2217,covered,EPG.ONE / Lorax121,7
-2223,covered,EPG.ONE / Lorax121,68
+2223,covered,EPG.ONE / Lorax121,66
 2227,covered,EPG.ONE / Lorax121,6
 2250,covered,EPG.ONE / Lorax121,79
 2285,covered,EPG.ONE / Lorax121,171
 2326,covered,EPG.ONE / Lorax121,30
-2351,covered,EPG.ONE / Lorax121,60
+2351,covered,EPG.ONE / Lorax121,59
 2355,covered,EPG.ONE / Lorax121,4
-2358,covered,EPG.ONE / Lorax121,32
-2362,covered,EPG.ONE / Lorax121,131
+2358,covered,EPG.ONE / Lorax121,31
+2362,covered,EPG.ONE / Lorax121,130
 2363,covered,EPG.ONE / Lorax121,8
 2370,covered,EPG.ONE / Lorax121,58
 2379,covered,EPG.ONE / Lorax121,44
 2480,covered,EPG.ONE / Lorax121,11
 2530,covered,EPG.ONE / Lorax121,95
 2618,missing,,0
-2630,covered,EPG.ONE / Lorax121,12
+2630,covered,EPG.ONE / Lorax121,11
 2682,covered,EPG.ONE / Lorax121,1
 2683,covered,EPG.ONE / Lorax121,6
 2684,covered,EPG.ONE / Lorax121,6
@@ -118,20 +118,20 @@
 2720,covered,EPG.ONE / Lorax121,6
 2782,covered,EPG.ONE / Lorax121,59
 2859,covered,EPG.ONE / Lorax121,8
-2877,covered,EPG.ONE / Lorax121,17
+2877,covered,EPG.ONE / Lorax121,16
 2878,missing,,0
 2879,missing,,0
 2880,covered,EPG.ONE / Lorax121,1
 2881,covered,EPG.ONE / Lorax121,1
-2883,covered,EPG.ONE / Lorax121,28
+2883,covered,EPG.ONE / Lorax121,27
 2884,missing,,0
 2885,missing,,0
 2886,missing,,0
 2887,missing,,0
 2888,covered,EPG.ONE / Lorax121,6
 2889,covered,EPG.ONE / Lorax121,12
-2890,covered,EPG.ONE / Lorax121,18
-2898,covered,EPG.ONE / Lorax121,12
+2890,covered,EPG.ONE / Lorax121,17
+2898,covered,EPG.ONE / Lorax121,11
 2901,missing,,0
 2902,missing,,0
 2903,missing,,0
@@ -148,7 +148,7 @@
 2916,covered,EPG.ONE / Lorax121,13
 2917,covered,EPG.ONE / Lorax121,12
 2918,covered,EPG.ONE / Lorax121,5
-2919,covered,EPG.ONE / Lorax121,14
+2919,covered,EPG.ONE / Lorax121,13
 2920,missing,,0
 2922,missing,,0
 2924,missing,,0
@@ -174,17 +174,17 @@
 3290,missing,,0
 3307,covered,EPG.ONE / Lorax121,17
 3309,covered,EPG.ONE / Lorax121,139
-3317,covered,EPG.ONE / Lorax121,12
+3317,covered,EPG.ONE / Lorax121,11
 3318,covered,EPG.ONE / Lorax121,32
 3328,covered,EPG.ONE / Lorax121,20
-3333,covered,EPG.ONE / Lorax121,92
-3334,covered,EPG.ONE / Lorax121,90
+3333,covered,EPG.ONE / Lorax121,90
+3334,covered,EPG.ONE / Lorax121,87
 3335,covered,EPG.ONE / Lorax121,6
 3336,covered,EPG.ONE / Lorax121,3
 3351,covered,EPG.ONE / Lorax121,139
 3380,covered,EPG.ONE / Lorax121,9
 3381,covered,EPG.ONE / Lorax121,10
-3553,covered,EPG.ONE / Lorax121,120
+3553,covered,EPG.ONE / Lorax121,119
 3560,covered,EPG.ONE / Lorax121,21
 3588,missing,,0
 3635,missing,,0
@@ -198,7 +198,7 @@
 3880,missing,,0
 3881,missing,,0
 3884,missing,,0
-3992,covered,EPG.ONE / Lorax121,12
+3992,covered,EPG.ONE / Lorax121,11
 3993,missing,,0
 3994,missing,,0
 4313,covered,EPG.ONE / Lorax121,115
@@ -239,7 +239,7 @@
 4572,covered,EPG.ONE / Lorax121,9
 4573,covered,EPG.ONE / Lorax121,195
 4575,covered,EPG.ONE / Lorax121,46
-4576,covered,EPG.ONE / Lorax121,92
+4576,covered,EPG.ONE / Lorax121,91
 4577,covered,EPG.ONE / Lorax121,115
 4578,covered,EPG.ONE / Lorax121,6
 4579,covered,EPG.ONE / Lorax121,26
@@ -247,9 +247,9 @@
 4587,missing,,0
 4605,covered,EPG.ONE / Lorax121,10
 4629,missing,,0
-4656,covered,EPG.ONE / Lorax121,95
-4678,covered,EPG.ONE / Lorax121,58
-4679,covered,EPG.ONE / Lorax121,12
+4656,covered,EPG.ONE / Lorax121,94
+4678,covered,EPG.ONE / Lorax121,57
+4679,covered,EPG.ONE / Lorax121,11
 4796,missing,,0
 5088,covered,EPG.ONE / Lorax121,11
 5700,covered,EPG.ONE / Lorax121,23
@@ -265,11 +265,11 @@
 6496,missing,,0
 6501,covered,EPG.ONE / Lorax121,15
 6502,covered,EPG.ONE / Lorax121,8
-6507,covered,EPG.ONE / Lorax121,13
+6507,covered,EPG.ONE / Lorax121,12
 6509,missing,,0
 6510,missing,,0
 6513,missing,,0
-6525,covered,EPG.ONE / Lorax121,13
+6525,covered,EPG.ONE / Lorax121,12
 6526,covered,EPG.ONE / Lorax121,13
 6533,missing,,0
 6555,covered,EPG.ONE / Lorax121,19
@@ -285,7 +285,7 @@
 6582,covered,EPG.ONE / Lorax121,97
 6586,missing,,0
 6685,covered,EPG.ONE / Lorax121,129
-6686,covered,EPG.ONE / Lorax121,175
+6686,covered,EPG.ONE / Lorax121,174
 6687,covered,EPG.ONE / Lorax121,151
 6688,covered,EPG.ONE / Lorax121,137
 6795,missing,,0
@@ -298,7 +298,7 @@
 6860,covered,EPG.ONE / Lorax121,54
 6861,covered,EPG.ONE / Lorax121,8
 7007,covered,EPG.ONE / Lorax121,4
-723,covered,EPG.ONE / Lorax121,185
+723,covered,EPG.ONE / Lorax121,184
 7233,covered,EPG.ONE / Lorax121,13
 7235,covered,EPG.ONE / Lorax121,54
 7236,covered,EPG.ONE / Lorax121,11
@@ -330,11 +330,11 @@
 7550,missing,,0
 7778,covered,EPG.ONE / Lorax121,1
 7783,covered,EPG.ONE / Lorax121,9
-7840,covered,EPG.ONE / Lorax121,24
-7841,covered,EPG.ONE / Lorax121,24
+7840,covered,EPG.ONE / Lorax121,23
+7841,covered,EPG.ONE / Lorax121,23
 7843,covered,EPG.ONE / Lorax121,12
-7876,covered,EPG.ONE / Lorax121,17
-7889,covered,EPG.ONE / Lorax121,15
+7876,covered,EPG.ONE / Lorax121,16
+7889,covered,EPG.ONE / Lorax121,14
 7890,covered,EPG.ONE / Lorax121,15
 7891,covered,EPG.ONE / Lorax121,11
 7892,covered,EPG.ONE / Lorax121,5
@@ -367,20 +367,20 @@
 8862,missing,,0
 8867,covered,EPG.ONE / Lorax121,17
 8872,covered,EPG.ONE / Lorax121,17
-8874,covered,EPG.ONE / Lorax121,26
-8878,covered,EPG.ONE / Lorax121,55
-8880,covered,EPG.ONE / Lorax121,10
+8874,covered,EPG.ONE / Lorax121,25
+8878,covered,EPG.ONE / Lorax121,54
+8880,covered,EPG.ONE / Lorax121,9
 8881,covered,EPG.ONE / Lorax121,9
 8883,covered,EPG.ONE / Lorax121,11
 8884,missing,,0
-8885,covered,EPG.ONE / Lorax121,50
+8885,covered,EPG.ONE / Lorax121,49
 8886,covered,EPG.ONE / Lorax121,1
 8890,missing,,0
 8891,covered,EPG.ONE / Lorax121,8
 8897,covered,EPG.ONE / Lorax121,46
 8898,covered,EPG.ONE / Lorax121,35
 8900,missing,,0
-8902,covered,EPG.ONE / Lorax121,42
+8902,covered,EPG.ONE / Lorax121,41
 8904,missing,,0
 8905,missing,,0
 8906,missing,,0
@@ -428,7 +428,7 @@
 9271,covered,EPG.ONE / Lorax121,11
 9272,covered,EPG.ONE / Lorax121,11
 9273,covered,EPG.ONE / Lorax121,13
-9274,covered,EPG.ONE / Lorax121,57
+9274,covered,EPG.ONE / Lorax121,56
 9278,covered,EPG.ONE / Lorax121,42
 9279,covered,EPG.ONE / Lorax121,10
 9280,covered,EPG.ONE / Lorax121,12
@@ -446,7 +446,10 @@
 9388,missing,,0
 9389,missing,,0
 9648,covered,EPG.ONE / Lorax121,15
-9764,covered,EPG.ONE / Lorax121,91
+9764,covered,EPG.ONE / Lorax121,90
+bein-sport-1-fr,covered,EPGX.NET,45
+bein-sport-2-fr,covered,EPGX.NET,44
+bein-sport-3-fr,covered,EPGX.NET,33
 bein-sports-xtra-us,covered,EPGX.NET,56
 box-beonedge,covered,EPGX.NET,21
 box-beonedge1live,missing,,0
@@ -466,7 +469,7 @@ box-sport-6-live,covered,EPGX.NET,20
 box-sport-7-live,covered,EPGX.NET,14
 box-sport-8-live,covered,EPGX.NET,12
 box-sport-9-live,covered,EPGX.NET,16
-box-sportcast,covered,EPGX.NET,20
+box-sportcast,covered,EPGX.NET,19
 box-sportcast-live1,covered,EPGX.NET,13
 box-sportcast-live2,covered,EPGX.NET,9
 box-sportcast-live3,covered,EPGX.NET,5
@@ -478,9 +481,9 @@ box-sportcast-live8,covered,EPGX.NET,5
 box-sportcast-live9,covered,EPGX.NET,5
 canal-pl-sport-3-cz,covered,EPGX.NET,2
 canal-pl-sport-cz,covered,EPGX.NET,40
-canal-pl-sport2-cz,covered,EPGX.NET,23
-dynamo-kyiv-tv,covered,EPGX.NET,27
-eurosport-3-pl,covered,EPGX.NET,40
+canal-pl-sport2-cz,covered,EPGX.NET,22
+dynamo-kyiv-tv,covered,EPGX.NET,26
+eurosport-3-pl,covered,EPGX.NET,39
 eurosport-4-pl,covered,EPGX.NET,39
 eurosport-4k,covered,EPGX.NET,37
 extreme-pl,covered,EPGX.NET,46
@@ -497,12 +500,12 @@ spor-smart-2-tr,covered,EPGX.NET,32
 sport-plus-kz,covered,EPGX.NET,33
 sport3-ua,covered,EPGX.NET,4
 sport4-ua,covered,EPGX.NET,76
-sport5,covered,EPGX.NET,29
+sport5,covered,EPGX.NET,28
 sportklub-pl,covered,EPGX.NET,22
 start,covered,EPGX.NET,33
 start-basket,covered,EPGX.NET,29
 start-triumf,covered,EPGX.NET,30
-tochka-otryva,covered,EPGX.NET,92
+tochka-otryva,covered,EPGX.NET,91
 tvn-turbo-pl,covered,EPGX.NET,67
 velilla-euro1984,covered,EPGX.NET,25
 velilla-euro1988,covered,EPGX.NET,28
@@ -510,12 +513,12 @@ velilla-euro1992,covered,EPGX.NET,29
 velilla-euro1996,covered,EPGX.NET,21
 velilla-euro2000,covered,EPGX.NET,26
 velilla-euro2004,covered,EPGX.NET,26
-velilla-euro2008,covered,EPGX.NET,27
+velilla-euro2008,covered,EPGX.NET,26
 velilla-euro2012,covered,EPGX.NET,25
 velilla-euro2016,covered,EPGX.NET,17
-velilla-euro2020,covered,EPGX.NET,23
+velilla-euro2020,covered,EPGX.NET,22
 velilla-euro2024,covered,EPGX.NET,19
-velilla-fifa-cwc2025,covered,EPGX.NET,24
+velilla-fifa-cwc2025,covered,EPGX.NET,23
 velilla-legendmatch,covered,EPGX.NET,25
 velilla-wc1966,covered,EPGX.NET,31
 velilla-wc1970,covered,EPGX.NET,31
@@ -525,7 +528,7 @@ velilla-wc1982,covered,EPGX.NET,30
 velilla-wc1986,covered,EPGX.NET,30
 velilla-wc1990,covered,EPGX.NET,27
 velilla-wc1994,covered,EPGX.NET,26
-velilla-wc1998,covered,EPGX.NET,22
+velilla-wc1998,covered,EPGX.NET,21
 velilla-wc2002,covered,EPGX.NET,25
 velilla-wc2006,covered,EPGX.NET,25
 velilla-wc2010,covered,EPGX.NET,25

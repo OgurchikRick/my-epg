@@ -446,6 +446,9 @@
 9389
 9648
 9764
+bein-sport-1-fr
+bein-sport-2-fr
+bein-sport-3-fr
 bein-sports-xtra-us
 box-beonedge
 box-beonedge1live
