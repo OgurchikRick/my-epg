@@ -120,7 +120,7 @@ def build(config, wanted, output_dir, now=None):
         for i, source in enumerate(active):
             urls = [source['url']] + source.get('fallback_urls', [])
             errors = []
-            for url in urls:
+            for url_index, url in enumerate(urls):
                 try:
                     raw, spool = work / f'{i}.input', work / f'{i}.programmes'
                     download(url, raw)
@@ -131,6 +131,8 @@ def build(config, wanted, output_dir, now=None):
                     print(f"{source['name']}: attempt failed ({type(exc).__name__}); trying next URL if configured")
             else:
                 raise RuntimeError(f"{source['name']}: all URLs failed: {'; '.join(errors)}")
+            if url_index > 0:
+                print(f"{source['name']}: fallback URL #{url_index} used")
             for tid, count in counts.items():
                 chosen[tid] = (source['name'], count)
                 selected[tid] = channels[tid]
@@ -139,12 +141,84 @@ def build(config, wanted, output_dir, now=None):
             raw.unlink()
         if not chosen:
             raise ValueError('No current programmes found; existing EPG kept')
+
+        # Validate against the previous report before replacing either published file.
+        # Detailed diagnostics help distinguish missing source data from playlist ID changes.
         previous = output_dir / 'coverage.csv'
         if previous.exists():
             with previous.open(encoding='utf-8-sig', newline='') as f:
-                previous_covered = {r['tvg-id'] for r in csv.DictReader(f) if r['status'] == 'covered'} & wanted
-            if previous_covered and len(set(chosen) & previous_covered) < len(previous_covered) * float(config.get('min_previous_coverage_ratio', 0.85)):
-                raise ValueError('Coverage dropped sharply; existing EPG kept. Check sources or threshold.')
+                previous_rows = list(csv.DictReader(f))
+
+            previous_covered_all = {
+                row['tvg-id']
+                for row in previous_rows
+                if row['status'] == 'covered'
+            }
+            previous_covered = previous_covered_all & wanted
+            removed_from_playlist = previous_covered_all - wanted
+            currently_covered_previous = set(chosen) & previous_covered
+            missing_previous = previous_covered - set(chosen)
+
+            threshold = float(config.get('min_previous_coverage_ratio', 0.85))
+            required_previous = len(previous_covered) * threshold
+            retention_ratio = (
+                len(currently_covered_previous) / len(previous_covered)
+                if previous_covered else None
+            )
+            current_coverage_ratio = len(chosen) / len(wanted)
+
+            print('\nCOVERAGE VALIDATION')
+            print(f'Playlist IDs:                         {len(wanted)}')
+            print(
+                f'Currently covered IDs:                {len(chosen)}/{len(wanted)} '
+                f'({current_coverage_ratio:.1%})'
+            )
+            print(f'Previously covered IDs (old report):  {len(previous_covered_all)}')
+            print(f'Previous IDs still in playlist:       {len(previous_covered)}')
+            print(f'Previous IDs removed from playlist:   {len(removed_from_playlist)}')
+
+            if retention_ratio is None:
+                print('Previous coverage retention:          n/a (no previous covered IDs remain in playlist)')
+            else:
+                print(
+                    f'Previous coverage retained:           '
+                    f'{len(currently_covered_previous)}/{len(previous_covered)} '
+                    f'({retention_ratio:.1%})'
+                )
+            print(
+                f'Required retention:                   {threshold:.0%} '
+                f'({required_previous:.1f} IDs)'
+            )
+
+            if missing_previous:
+                sample_limit = 25
+                print(f'Previously covered IDs now missing:   {len(missing_previous)}')
+                for channel_id in sorted(missing_previous)[:sample_limit]:
+                    print(f'  - {channel_id}')
+                if len(missing_previous) > sample_limit:
+                    print(f'  ... and {len(missing_previous) - sample_limit} more')
+            else:
+                print('Previously covered IDs now missing:   0')
+
+            if removed_from_playlist:
+                sample_limit = 10
+                print(f'Old covered IDs no longer in playlist (sample):')
+                for channel_id in sorted(removed_from_playlist)[:sample_limit]:
+                    print(f'  - {channel_id}')
+                if len(removed_from_playlist) > sample_limit:
+                    print(f'  ... and {len(removed_from_playlist) - sample_limit} more')
+
+            if previous_covered and len(currently_covered_previous) < required_previous:
+                retained = len(currently_covered_previous)
+                ratio_text = f'{retention_ratio:.1%}' if retention_ratio is not None else 'n/a'
+                raise ValueError(
+                    'Coverage dropped sharply; existing EPG kept. '
+                    f'Retained {retained}/{len(previous_covered)} previously covered IDs '
+                    f'({ratio_text}); required at least {threshold:.0%}. '
+                    'See the missing-ID list above; check source feeds, ID mappings, '
+                    'playlist changes, or days_ahead.'
+                )
+
         archive = work / 'merged_epg.xml.gz'
         with archive.open('wb') as raw, gzip.GzipFile(fileobj=raw, mode='wb', mtime=0) as out:
             out.write(b'<?xml version="1.0" encoding="UTF-8"?>\n<tv generator-info-name="Personal EPG Merger">\n')
