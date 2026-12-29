@@ -1,6 +1,6 @@
 {
   "days_ahead": 7,
-  "min_previous_coverage_ratio": 0.85,
+  "min_previous_coverage_ratio": 0.5,
   "sources": [
     {
       "name": "EPG.ONE / Lorax121",
