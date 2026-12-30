@@ -1,7 +1,7 @@
 ﻿tvg-id,status,source,programmes
-1042,covered,EPG.ONE / Lorax121,65
+1042,covered,EPG.ONE / Lorax121,56
 11086,missing,,0
-11394,covered,EPG.ONE / Lorax121,43
+11394,covered,EPG.ONE / Lorax121,37
 11395,missing,,0
 11396,missing,,0
 11397,missing,,0
@@ -13,7 +13,7 @@
 11414,covered,EPG.ONE / Lorax121,18
 11415,missing,,0
 11416,missing,,0
-11417,covered,EPG.ONE / Lorax121,56
+11417,covered,EPG.ONE / Lorax121,44
 11418,missing,,0
 11419,missing,,0
 11421,missing,,0
@@ -37,40 +37,40 @@
 11925,missing,,0
 11974,missing,,0
 11997,missing,,0
-2003,covered,EPG.ONE / Lorax121,109
-2005,covered,EPG.ONE / Lorax121,72
-2042,covered,EPG.ONE / Lorax121,120
-2043,covered,EPG.ONE / Lorax121,91
-2044,covered,EPG.ONE / Lorax121,71
-2050,covered,EPG.ONE / Lorax121,103
-2051,covered,EPG.ONE / Lorax121,85
+2003,covered,EPG.ONE / Lorax121,96
+2005,covered,EPG.ONE / Lorax121,63
+2042,covered,EPG.ONE / Lorax121,108
+2043,covered,EPG.ONE / Lorax121,80
+2044,covered,EPG.ONE / Lorax121,62
+2050,covered,EPG.ONE / Lorax121,91
+2051,covered,EPG.ONE / Lorax121,69
 2052,missing,,0
-2054,covered,EPG.ONE / Lorax121,104
-2055,covered,EPG.ONE / Lorax121,63
+2054,covered,EPG.ONE / Lorax121,93
+2055,covered,EPG.ONE / Lorax121,54
 2079,missing,,0
 2084,missing,,0
 2085,missing,,0
 2094,missing,,0
 2096,missing,,0
 2098,missing,,0
-2099,covered,EPG.ONE / Lorax121,78
-2100,covered,EPG.ONE / Lorax121,76
+2099,covered,EPG.ONE / Lorax121,70
+2100,covered,EPG.ONE / Lorax121,55
 2102,missing,,0
 2104,missing,,0
-2105,covered,EPG.ONE / Lorax121,66
+2105,covered,EPG.ONE / Lorax121,55
 2106,missing,,0
 2107,missing,,0
 2118,missing,,0
 2123,missing,,0
-2138,covered,EPG.ONE / Lorax121,139
+2138,covered,EPG.ONE / Lorax121,120
 2144,missing,,0
 2145,missing,,0
-2147,covered,EPG.ONE / Lorax121,265
+2147,covered,EPG.ONE / Lorax121,229
 2148,missing,,0
 2181,missing,,0
 2197,missing,,0
 2198,missing,,0
-2201,covered,EPG.ONE / Lorax121,174
+2201,covered,EPG.ONE / Lorax121,147
 2204,missing,,0
 2205,missing,,0
 2210,missing,,0
@@ -78,21 +78,21 @@
 2217,missing,,0
 2223,missing,,0
 2227,missing,,0
-2250,covered,EPG.ONE / Lorax121,104
+2250,covered,EPG.ONE / Lorax121,93
 2351,missing,,0
 2355,missing,,0
 2358,missing,,0
-2362,covered,EPG.ONE / Lorax121,242
+2362,covered,EPG.ONE / Lorax121,212
 2363,missing,,0
-2370,covered,EPG.ONE / Lorax121,36
-2379,covered,EPG.ONE / Lorax121,49
-2530,covered,EPG.ONE / Lorax121,75
-2682,covered,EPG.ONE / Lorax121,11
-2683,covered,EPG.ONE / Lorax121,7
-2684,covered,EPG.ONE / Lorax121,7
-2719,covered,EPG.ONE / Lorax121,7
-2720,covered,EPG.ONE / Lorax121,7
-2782,covered,EPG.ONE / Lorax121,89
+2370,covered,EPG.ONE / Lorax121,27
+2379,covered,EPG.ONE / Lorax121,52
+2530,covered,EPG.ONE / Lorax121,65
+2682,covered,EPG.ONE / Lorax121,20
+2683,covered,EPG.ONE / Lorax121,6
+2684,covered,EPG.ONE / Lorax121,6
+2719,covered,EPG.ONE / Lorax121,6
+2720,covered,EPG.ONE / Lorax121,6
+2782,covered,EPG.ONE / Lorax121,79
 2859,missing,,0
 2877,missing,,0
 2878,missing,,0
@@ -100,10 +100,10 @@
 2880,missing,,0
 2881,missing,,0
 2883,missing,,0
-2888,covered,EPG.ONE / Lorax121,7
+2888,covered,EPG.ONE / Lorax121,33
 2889,missing,,0
 2890,missing,,0
-2904,covered,EPG.ONE / Lorax121,54
+2904,covered,EPG.ONE / Lorax121,61
 2909,missing,,0
 2910,missing,,0
 2911,missing,,0
@@ -116,17 +116,17 @@
 2920,missing,,0
 2924,missing,,0
 2931,missing,,0
-2932,covered,EPG.ONE / Lorax121,60
+2932,covered,EPG.ONE / Lorax121,53
 2950,missing,,0
 3060,missing,,0
 3101,missing,,0
 3104,missing,,0
 3105,missing,,0
 3106,missing,,0
-3118,covered,EPG.ONE / Lorax121,43
+3118,covered,EPG.ONE / Lorax121,45
 3290,missing,,0
 3307,missing,,0
-3309,covered,EPG.ONE / Lorax121,72
+3309,covered,EPG.ONE / Lorax121,62
 3317,missing,,0
 3318,missing,,0
 3328,missing,,0
@@ -134,15 +134,15 @@
 3334,missing,,0
 3335,missing,,0
 3336,missing,,0
-3351,covered,EPG.ONE / Lorax121,181
-3553,covered,EPG.ONE / Lorax121,120
+3351,covered,EPG.ONE / Lorax121,158
+3553,covered,EPG.ONE / Lorax121,109
 3560,missing,,0
 3792,missing,,0
 3884,missing,,0
-3992,covered,EPG.ONE / Lorax121,11
-3993,covered,EPG.ONE / Lorax121,1
-3994,covered,EPG.ONE / Lorax121,8
-4313,covered,EPG.ONE / Lorax121,131
+3992,covered,EPG.ONE / Lorax121,19
+3993,missing,,0
+3994,covered,EPG.ONE / Lorax121,16
+4313,covered,EPG.ONE / Lorax121,117
 4522,missing,,0
 4525,missing,,0
 4526,missing,,0
@@ -158,33 +158,33 @@
 4543,missing,,0
 4544,missing,,0
 4545,missing,,0
-4548,covered,EPG.ONE / Lorax121,39
-4550,covered,EPG.ONE / Lorax121,49
-4551,covered,EPG.ONE / Lorax121,53
-4556,covered,EPG.ONE / Lorax121,30
-4557,covered,EPG.ONE / Lorax121,50
+4548,covered,EPG.ONE / Lorax121,43
+4550,covered,EPG.ONE / Lorax121,51
+4551,covered,EPG.ONE / Lorax121,51
+4556,covered,EPG.ONE / Lorax121,38
+4557,covered,EPG.ONE / Lorax121,55
 4558,missing,,0
 4562,missing,,0
-4569,covered,EPG.ONE / Lorax121,37
-4570,covered,EPG.ONE / Lorax121,31
-4571,covered,EPG.ONE / Lorax121,92
+4569,covered,EPG.ONE / Lorax121,14
+4570,covered,EPG.ONE / Lorax121,9
+4571,covered,EPG.ONE / Lorax121,80
 4572,missing,,0
-4573,covered,EPG.ONE / Lorax121,169
-4575,covered,EPG.ONE / Lorax121,69
-4576,covered,EPG.ONE / Lorax121,134
-4577,covered,EPG.ONE / Lorax121,158
-4578,covered,EPG.ONE / Lorax121,7
+4573,covered,EPG.ONE / Lorax121,177
+4575,covered,EPG.ONE / Lorax121,67
+4576,covered,EPG.ONE / Lorax121,124
+4577,covered,EPG.ONE / Lorax121,157
+4578,covered,EPG.ONE / Lorax121,6
 4579,missing,,0
 4585,missing,,0
 4587,missing,,0
 4629,missing,,0
-4656,covered,EPG.ONE / Lorax121,137
+4656,covered,EPG.ONE / Lorax121,127
 4678,missing,,0
 4679,missing,,0
 4796,missing,,0
-5700,covered,EPG.ONE / Lorax121,35
+5700,covered,EPG.ONE / Lorax121,27
 5950,missing,,0
-5sport-plus-il,covered,EPGX.NET,27
+5sport-plus-il,covered,EPGX.NET,33
 6489,missing,,0
 6490,missing,,0
 6491,missing,,0
@@ -207,14 +207,14 @@
 6557,missing,,0
 6560,missing,,0
 6561,missing,,0
-6581,covered,EPG.ONE / Lorax121,117
-6582,covered,EPG.ONE / Lorax121,95
+6581,covered,EPG.ONE / Lorax121,126
+6582,covered,EPG.ONE / Lorax121,111
 6586,missing,,0
-6686,covered,EPG.ONE / Lorax121,170
-6688,covered,EPG.ONE / Lorax121,99
-6860,covered,EPG.ONE / Lorax121,34
+6686,covered,EPG.ONE / Lorax121,149
+6688,covered,EPG.ONE / Lorax121,91
+6860,covered,EPG.ONE / Lorax121,26
 6861,missing,,0
-723,covered,EPG.ONE / Lorax121,213
+723,covered,EPG.ONE / Lorax121,185
 7233,missing,,0
 7517,missing,,0
 7531,missing,,0
@@ -269,9 +269,9 @@
 8886,missing,,0
 8890,missing,,0
 8891,missing,,0
-8897,covered,EPG.ONE / Lorax121,57
+8897,covered,EPG.ONE / Lorax121,51
 8898,missing,,0
-8900,covered,EPG.ONE / Lorax121,49
+8900,covered,EPG.ONE / Lorax121,44
 8902,missing,,0
 8904,missing,,0
 8905,missing,,0
@@ -304,192 +304,192 @@
 9248,missing,,0
 9249,missing,,0
 9250,missing,,0
-9262,covered,EPG.ONE / Lorax121,3
+9262,missing,,0
 9384,missing,,0
 9385,missing,,0
 9386,missing,,0
 9387,missing,,0
 9388,missing,,0
 9389,missing,,0
-9764,covered,EPG.ONE / Lorax121,111
-arena-premium-1,covered,EPGX.NET,19
-arena-premium-2,covered,EPGX.NET,17
-arena-premium-3,covered,EPGX.NET,21
-arena-sport-1-hr,covered,EPGX.NET,23
-arena-sport-1x2-rs,covered,EPGX.NET,2
-arena-sport-2,covered,EPGX.NET,21
-arena-sport-3-hr,covered,EPGX.NET,25
-arena-sport-4-hr,covered,EPGX.NET,21
-arena-sport-5,covered,EPGX.NET,17
-arena-sport-5-hr,covered,EPGX.NET,13
-arena-sport-6,covered,EPGX.NET,27
-arena-sport-6-hr,covered,EPGX.NET,11
-arena-sport-7,covered,EPGX.NET,29
-arena-sport-7-hr,covered,EPGX.NET,23
-arena-sport-8,covered,EPGX.NET,21
-arena-sport-9-rs,covered,EPGX.NET,24
-bein-sport-1-fr,covered,EPGX.NET,35
-bein-sport-2-fr,covered,EPGX.NET,23
-bein-sport-3-fr,covered,EPGX.NET,20
-bein-sports-1-tr,covered,EPGX.NET,20
-bein-sports-2-tr,covered,EPGX.NET,18
-bein-sports-3-tr,covered,EPGX.NET,14
-bein-sports-4-tr,covered,EPGX.NET,13
-bein-sports-haber-tr,covered,EPGX.NET,35
-bein-sports-max-1-tr,covered,EPGX.NET,11
-box-beonedge,covered,EPGX.NET,16
+9764,covered,EPG.ONE / Lorax121,103
+arena-premium-1,covered,EPGX.NET,26
+arena-premium-2,covered,EPGX.NET,28
+arena-premium-3,covered,EPGX.NET,29
+arena-sport-1-hr,covered,EPGX.NET,27
+arena-sport-1x2-rs,covered,EPGX.NET,1
+arena-sport-2,covered,EPGX.NET,27
+arena-sport-3-hr,covered,EPGX.NET,27
+arena-sport-4-hr,covered,EPGX.NET,24
+arena-sport-5,covered,EPGX.NET,23
+arena-sport-5-hr,covered,EPGX.NET,16
+arena-sport-6,covered,EPGX.NET,29
+arena-sport-6-hr,covered,EPGX.NET,15
+arena-sport-7,covered,EPGX.NET,33
+arena-sport-7-hr,covered,EPGX.NET,27
+arena-sport-8,covered,EPGX.NET,25
+arena-sport-9-rs,covered,EPGX.NET,25
+bein-sport-1-fr,covered,EPGX.NET,37
+bein-sport-2-fr,covered,EPGX.NET,26
+bein-sport-3-fr,covered,EPGX.NET,25
+bein-sports-1-tr,covered,EPGX.NET,29
+bein-sports-2-tr,covered,EPGX.NET,16
+bein-sports-3-tr,covered,EPGX.NET,23
+bein-sports-4-tr,covered,EPGX.NET,17
+bein-sports-haber-tr,covered,EPGX.NET,47
+bein-sports-max-1-tr,covered,EPGX.NET,15
+box-beonedge,covered,EPGX.NET,20
 box-beonedge1live,missing,,0
 box-beonedge2live,covered,EPGX.NET,6
-box-sportcast,covered,EPGX.NET,15
-box-sportcast-live1,covered,EPGX.NET,10
-box-sportcast-live2,covered,EPGX.NET,8
-box-sportcast-live3,covered,EPGX.NET,12
-box-sportcast-live4,covered,EPGX.NET,12
-box-sportcast-live5,covered,EPGX.NET,10
-box-sportcast-live6,covered,EPGX.NET,8
-box-sportcast-live7,covered,EPGX.NET,6
-bt-sport1,covered,EPGX.NET,25
-bt-sport2,covered,EPGX.NET,32
-bt-sport3,covered,EPGX.NET,45
-bt-sport4,covered,EPGX.NET,52
-canal-pl-sport-1,covered,EPGX.NET,28
-canal-pl-sport-2,covered,EPGX.NET,19
-canal-pl-sport-3,covered,EPGX.NET,23
+box-sportcast,covered,EPGX.NET,16
+box-sportcast-live1,covered,EPGX.NET,7
+box-sportcast-live2,covered,EPGX.NET,7
+box-sportcast-live3,covered,EPGX.NET,9
+box-sportcast-live4,covered,EPGX.NET,9
+box-sportcast-live5,covered,EPGX.NET,7
+box-sportcast-live6,covered,EPGX.NET,7
+box-sportcast-live7,covered,EPGX.NET,7
+bt-sport1,covered,EPGX.NET,54
+bt-sport2,covered,EPGX.NET,55
+bt-sport3,covered,EPGX.NET,54
+bt-sport4,covered,EPGX.NET,50
+canal-pl-sport-1,covered,EPGX.NET,36
+canal-pl-sport-2,covered,EPGX.NET,25
+canal-pl-sport-3,covered,EPGX.NET,27
 canal-pl-sport-3-cz,covered,EPGX.NET,3
-canal-pl-sport-4,covered,EPGX.NET,24
-canal-pl-sport-5,covered,EPGX.NET,20
-canal-pl-sport-cz,covered,EPGX.NET,21
-canal-pl-sport-fr,covered,EPGX.NET,22
-canal-pl-sport2-cz,covered,EPGX.NET,19
-canal11-pt,covered,EPGX.NET,32
-cbs-sports-network-us,covered,EPGX.NET,31
-cosmote-sport1-gr,covered,EPGX.NET,17
-cosmote-sport2-gr,covered,EPGX.NET,16
-cosmote-sport3-gr,covered,EPGX.NET,19
-cosmote-sport4-gr,covered,EPGX.NET,16
-cosmote-sport5-gr,covered,EPGX.NET,31
-cosmote-sport6-gr,covered,EPGX.NET,22
-cosmote-sport7-gr,covered,EPGX.NET,15
-cosmote-sport8-gr,covered,EPGX.NET,14
-cosmote-sport9-gr,covered,EPGX.NET,14
-dazn-laliga-es,covered,EPGX.NET,25
-dazn-laliga2-es,covered,EPGX.NET,10
-dazn1-es,covered,EPGX.NET,19
-dazn2-es,covered,EPGX.NET,12
-digisport1,covered,EPGX.NET,57
-digisport2,covered,EPGX.NET,33
-digisport3,covered,EPGX.NET,72
-digisport4,covered,EPGX.NET,18
-eleven-sport1-pt,covered,EPGX.NET,24
-eleven-sport2-pt,covered,EPGX.NET,24
-eleven-sport3-pt,covered,EPGX.NET,19
+canal-pl-sport-4,covered,EPGX.NET,30
+canal-pl-sport-5,covered,EPGX.NET,24
+canal-pl-sport-cz,covered,EPGX.NET,35
+canal-pl-sport-fr,covered,EPGX.NET,35
+canal-pl-sport2-cz,covered,EPGX.NET,23
+canal11-pt,covered,EPGX.NET,40
+cbs-sports-network-us,covered,EPGX.NET,37
+cosmote-sport1-gr,covered,EPGX.NET,20
+cosmote-sport2-gr,covered,EPGX.NET,20
+cosmote-sport3-gr,covered,EPGX.NET,24
+cosmote-sport4-gr,covered,EPGX.NET,23
+cosmote-sport5-gr,covered,EPGX.NET,37
+cosmote-sport6-gr,covered,EPGX.NET,27
+cosmote-sport7-gr,covered,EPGX.NET,20
+cosmote-sport8-gr,covered,EPGX.NET,19
+cosmote-sport9-gr,covered,EPGX.NET,19
+dazn-laliga-es,covered,EPGX.NET,36
+dazn-laliga2-es,covered,EPGX.NET,12
+dazn1-es,covered,EPGX.NET,27
+dazn2-es,covered,EPGX.NET,13
+digisport1,covered,EPGX.NET,58
+digisport2,covered,EPGX.NET,43
+digisport3,covered,EPGX.NET,77
+digisport4,covered,EPGX.NET,21
+eleven-sport1-pt,covered,EPGX.NET,28
+eleven-sport2-pt,covered,EPGX.NET,26
+eleven-sport3-pt,covered,EPGX.NET,23
 eleven-sport4-pt,covered,EPGX.NET,15
-eleven-sport5-pt,covered,EPGX.NET,22
-eleven-sports-1,covered,EPGX.NET,39
-eleven-sports-2,covered,EPGX.NET,38
-eleven-sports-3,covered,EPGX.NET,30
-eleven-sports-4,covered,EPGX.NET,30
-espn-us,covered,EPGX.NET,19
+eleven-sport5-pt,covered,EPGX.NET,25
+eleven-sports-1,covered,EPGX.NET,45
+eleven-sports-2,covered,EPGX.NET,40
+eleven-sports-3,covered,EPGX.NET,40
+eleven-sports-4,covered,EPGX.NET,37
+espn-us,covered,EPGX.NET,25
 espn1-nl,covered,EPGX.NET,51
-espn2-nl,covered,EPGX.NET,57
-espn2-us,covered,EPGX.NET,28
-espn3-nl,covered,EPGX.NET,43
-espn4-nl,covered,EPGX.NET,29
-eurosport1,covered,EPGX.NET,41
-eurosport2,covered,EPGX.NET,36
-extreme-pl,covered,EPGX.NET,38
-fox-sports-501-au,covered,EPGX.NET,38
-fox-sports-506-au,covered,EPGX.NET,29
-fox-sports1-ar,covered,EPGX.NET,24
-fox-sports1-mx,covered,EPGX.NET,41
+espn2-nl,covered,EPGX.NET,66
+espn2-us,covered,EPGX.NET,32
+espn3-nl,covered,EPGX.NET,58
+espn4-nl,covered,EPGX.NET,35
+eurosport1,covered,EPGX.NET,43
+eurosport2,covered,EPGX.NET,44
+extreme-pl,covered,EPGX.NET,46
+fox-sports-501-au,covered,EPGX.NET,58
+fox-sports-506-au,covered,EPGX.NET,36
+fox-sports1-ar,covered,EPGX.NET,29
+fox-sports1-mx,covered,EPGX.NET,47
 https://abc.doas.top/picons/canal-pl-sport-fr.png,missing,,0
 https://abc.doas.top/picons/m-plus-deport2-es.png,missing,,0
-m-plus-deport-es,covered,EPGX.NET,38
-m-plus-deport2-es,covered,EPGX.NET,6
-m-plus-deport4-es,covered,EPGX.NET,6
-m-plus-deport5-es,covered,EPGX.NET,6
-m-plus-deport6-es,covered,EPGX.NET,6
-m-plus-laliga-es,covered,EPGX.NET,33
+m-plus-deport-es,covered,EPGX.NET,37
+m-plus-deport2-es,covered,EPGX.NET,5
+m-plus-deport4-es,covered,EPGX.NET,5
+m-plus-deport5-es,covered,EPGX.NET,5
+m-plus-deport6-es,covered,EPGX.NET,5
+m-plus-laliga-es,covered,EPGX.NET,36
 m-plus-laliga2-es,covered,EPGX.NET,4
 m-plus-laliga3-es,covered,EPGX.NET,4
 m-plus-laliga4-es,covered,EPGX.NET,4
-m-plus-ligac-es,covered,EPGX.NET,24
+m-plus-ligac-es,covered,EPGX.NET,29
 m-plus-ligac2-es,covered,EPGX.NET,4
 m-plus-ligac3-es,covered,EPGX.NET,4
 m-plus-ligac4-es,covered,EPGX.NET,4
-match-football1,covered,EPGX.NET,20
-match-football2,covered,EPGX.NET,20
-match-football3,covered,EPGX.NET,23
-match-tv,covered,EPGX.NET,38
-megogo-sport,covered,EPGX.NET,23
-ms-sport-de,covered,EPGX.NET,11
-nova-sport-bg,covered,EPGX.NET,21
-nova-sport1-cz,covered,EPGX.NET,31
-nova-sport2-cz,covered,EPGX.NET,17
-nova-sport3-cz,covered,EPGX.NET,19
-nova-sport4-cz,covered,EPGX.NET,15
-nova-sport6-cz,covered,EPGX.NET,20
-okko-football,covered,EPGX.NET,26
-okko-sport,covered,EPGX.NET,24
-okko-sport-2,covered,EPGX.NET,29
-orf-sport-plus,covered,EPGX.NET,41
-polsat-sport,covered,EPGX.NET,17
-polsat-sport-extra,covered,EPGX.NET,14
-polsat-sport-fight,covered,EPGX.NET,24
-polsat-sport-news,covered,EPGX.NET,15
-polsat-sport-pr1,covered,EPGX.NET,26
-polsat-sport-pr2,covered,EPGX.NET,26
-polsat-sport-pr3,covered,EPGX.NET,16
-polsat-sport-pr4,covered,EPGX.NET,12
-polsat-sport-pr5,covered,EPGX.NET,15
-polsat-sport-pr6,covered,EPGX.NET,15
-premier-sports-1-uk,covered,EPGX.NET,34
-prima-sport-1,covered,EPGX.NET,57
-prima-sport-2,covered,EPGX.NET,33
-real-madrid-tv,covered,EPGX.NET,10
-rmc-sport1-fr,covered,EPGX.NET,19
-rmc-sport2-fr,covered,EPGX.NET,10
-s-sport-2-tr,covered,EPGX.NET,1
-s-sport-tr,covered,EPGX.NET,29
-setanta-kz,covered,EPGX.NET,22
-setanta-md,covered,EPGX.NET,21
-setanta-plus-ua,covered,EPGX.NET,17
-setanta-sports,covered,EPGX.NET,18
-setanta-sports-plus,covered,EPGX.NET,17
-setanta-ua,covered,EPGX.NET,16
-setanta1-ge,covered,EPGX.NET,18
-setanta1-kz,covered,EPGX.NET,18
-setanta1-lt,covered,EPGX.NET,19
-setanta2-ge,covered,EPGX.NET,20
-setanta2-kz,covered,EPGX.NET,17
-setanta2-lt,covered,EPGX.NET,19
-setanta3-ge,covered,EPGX.NET,19
+match-football1,covered,EPGX.NET,23
+match-football2,covered,EPGX.NET,23
+match-football3,covered,EPGX.NET,27
+match-tv,covered,EPGX.NET,39
+megogo-sport,covered,EPGX.NET,28
+ms-sport-de,covered,EPGX.NET,19
+nova-sport-bg,covered,EPGX.NET,28
+nova-sport1-cz,covered,EPGX.NET,37
+nova-sport2-cz,covered,EPGX.NET,22
+nova-sport3-cz,covered,EPGX.NET,23
+nova-sport4-cz,covered,EPGX.NET,19
+nova-sport6-cz,covered,EPGX.NET,18
+okko-football,covered,EPGX.NET,30
+okko-sport,covered,EPGX.NET,37
+okko-sport-2,covered,EPGX.NET,33
+orf-sport-plus,covered,EPGX.NET,45
+polsat-sport,covered,EPGX.NET,23
+polsat-sport-extra,covered,EPGX.NET,19
+polsat-sport-fight,covered,EPGX.NET,30
+polsat-sport-news,covered,EPGX.NET,19
+polsat-sport-pr1,covered,EPGX.NET,29
+polsat-sport-pr2,covered,EPGX.NET,32
+polsat-sport-pr3,covered,EPGX.NET,23
+polsat-sport-pr4,covered,EPGX.NET,16
+polsat-sport-pr5,covered,EPGX.NET,17
+polsat-sport-pr6,covered,EPGX.NET,19
+premier-sports-1-uk,covered,EPGX.NET,37
+prima-sport-1,covered,EPGX.NET,60
+prima-sport-2,covered,EPGX.NET,42
+real-madrid-tv,covered,EPGX.NET,11
+rmc-sport1-fr,covered,EPGX.NET,23
+rmc-sport2-fr,covered,EPGX.NET,15
+s-sport-2-tr,covered,EPGX.NET,8
+s-sport-tr,covered,EPGX.NET,10
+setanta-kz,covered,EPGX.NET,27
+setanta-md,covered,EPGX.NET,22
+setanta-plus-ua,covered,EPGX.NET,19
+setanta-sports,covered,EPGX.NET,24
+setanta-sports-plus,covered,EPGX.NET,19
+setanta-ua,covered,EPGX.NET,19
+setanta1-ge,covered,EPGX.NET,21
+setanta1-kz,covered,EPGX.NET,22
+setanta1-lt,covered,EPGX.NET,22
+setanta2-ge,covered,EPGX.NET,23
+setanta2-kz,covered,EPGX.NET,20
+setanta2-lt,covered,EPGX.NET,22
+setanta3-ge,covered,EPGX.NET,21
 silk-sport-1-ge,missing,,0
 silk-sport-2-ge,missing,,0
 silk-sport-3-ge,missing,,0
-sky-sports-maine,covered,EPGX.NET,17
-spor-smart-2-tr,covered,EPGX.NET,25
-sport1-de,covered,EPGX.NET,18
+sky-sports-maine,covered,EPGX.NET,27
+spor-smart-2-tr,covered,EPGX.NET,29
+sport1-de,covered,EPGX.NET,31
 sport3-ua,covered,EPGX.NET,4
-sport4-ua,covered,EPGX.NET,60
-sport5,covered,EPGX.NET,28
-sportdigital-1plus,covered,EPGX.NET,34
-sportdigital-fussball,covered,EPGX.NET,25
-sportklub-pl,covered,EPGX.NET,18
-suspilne-sport-ua,covered,EPGX.NET,36
-trace-sport-stars,covered,EPGX.NET,73
-tv3-sport-3,covered,EPGX.NET,6
-tv3-sport-open,covered,EPGX.NET,21
-tvn-turbo-pl,covered,EPGX.NET,57
-tvplay-sports,covered,EPGX.NET,19
-tvplay-sports-plus,covered,EPGX.NET,18
-upltv,covered,EPGX.NET,20
-yes-sport-1,covered,EPGX.NET,28
-yes-sport-2,covered,EPGX.NET,27
-yes-sport-3,covered,EPGX.NET,24
-yes-sport-4,covered,EPGX.NET,20
-yes-sport-5,covered,EPGX.NET,34
-ziggo-sport1-nl,covered,EPGX.NET,41
-ziggo-sport2-nl,covered,EPGX.NET,29
-ziggo-sport3-nl,covered,EPGX.NET,44
-ziggo-sport6-nl,covered,EPGX.NET,31
+sport4-ua,covered,EPGX.NET,67
+sport5,covered,EPGX.NET,33
+sportdigital-1plus,covered,EPGX.NET,47
+sportdigital-fussball,covered,EPGX.NET,28
+sportklub-pl,covered,EPGX.NET,25
+suspilne-sport-ua,covered,EPGX.NET,42
+trace-sport-stars,covered,EPGX.NET,87
+tv3-sport-3,covered,EPGX.NET,7
+tv3-sport-open,covered,EPGX.NET,22
+tvn-turbo-pl,covered,EPGX.NET,63
+tvplay-sports,covered,EPGX.NET,22
+tvplay-sports-plus,covered,EPGX.NET,21
+upltv,covered,EPGX.NET,23
+yes-sport-1,covered,EPGX.NET,38
+yes-sport-2,covered,EPGX.NET,43
+yes-sport-3,covered,EPGX.NET,39
+yes-sport-4,covered,EPGX.NET,35
+yes-sport-5,covered,EPGX.NET,38
+ziggo-sport1-nl,covered,EPGX.NET,59
+ziggo-sport2-nl,covered,EPGX.NET,30
+ziggo-sport3-nl,covered,EPGX.NET,39
+ziggo-sport6-nl,covered,EPGX.NET,43
