@@ -39,9 +39,7 @@
 2003
 2005
 2042
-2043
 2044
-2050
 2051
 2052
 2054
@@ -61,7 +59,6 @@
 2107
 2118
 2123
-2138
 2144
 2145
 2147
@@ -83,7 +80,6 @@
 2358
 2362
 2363
-2370
 2379
 2530
 2682
@@ -128,7 +124,6 @@
 3309
 3317
 3318
-3328
 3333
 3334
 3335
@@ -176,9 +171,7 @@
 4579
 4585
 4587
-4629
 4656
-4678
 4679
 4796
 5700
@@ -211,7 +204,6 @@
 6586
 6686
 6688
-6860
 6861
 723
 7233
@@ -243,7 +235,6 @@
 8344
 8407
 88001
-88010
 88014
 88018
 88019
@@ -262,7 +253,6 @@
 8878
 8880
 8881
-8883
 8884
 8885
 8886
@@ -286,10 +276,8 @@
 8919
 8920
 8921
-9035
 9051
 9160
-9162
 9213
 9216
 9217
@@ -397,12 +385,10 @@ espn4-nl
 eurosport1
 eurosport2
 extreme-pl
-fox-sports-501-au
-fox-sports-506-au
-fox-sports1-ar
-fox-sports1-mx
 https://abc.doas.top/picons/canal-pl-sport-fr.png
 https://abc.doas.top/picons/m-plus-deport2-es.png
+kyivstar-football-1
+kyivstar-sport-1
 m-plus-deport-es
 m-plus-deport2-es
 m-plus-deport4-es
@@ -445,17 +431,14 @@ polsat-sport-pr6
 premier-sports-1-uk
 prima-sport-1
 prima-sport-2
-real-madrid-tv
 rmc-sport1-fr
 rmc-sport2-fr
 s-sport-2-tr
 s-sport-tr
 setanta-kz
 setanta-md
-setanta-plus-ua
 setanta-sports
 setanta-sports-plus
-setanta-ua
 setanta1-ge
 setanta1-kz
 setanta1-lt
